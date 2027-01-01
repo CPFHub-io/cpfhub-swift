@@ -4,7 +4,7 @@
 
 Look up a CPF, Brazil's individual taxpayer ID, and get the name, gender and date of birth in JSON.
 
-> **There is no Swift package yet.** This repository only holds the draft manifest and planned examples, so nothing here can be installed. The API is plain HTTP and works from Swift today: copy the [Swift example (in Portuguese)](https://www.cpfhub.io/documentacao/quickstart/swift).
+> **There is no Swift package yet.** This repository only holds the draft manifest and planned examples, so nothing here can be installed. The API is plain HTTP and works from Swift today: use any HTTP client and follow the [CPF lookup reference](https://www.cpfhub.io/en/documentation/reference/cpf).
 
 **10,000+ companies · 50M+ validations · Free plan: 50 credits/month, no credit card**
 
@@ -51,6 +51,6 @@ CPFHub.io is a private company and is not affiliated with Receita Federal. Every
 
 API de consulta de CPF da [CPFHub.io](https://www.cpfhub.io): envie o CPF e receba nome, gênero e data de nascimento em JSON.
 
-**Ainda não existe pacote para Swift.** Este repositório guarda só o rascunho do manifesto e exemplos planejados. A API é HTTP simples e já funciona em Swift: copie o [exemplo em Swift](https://www.cpfhub.io/documentacao/quickstart/swift).
+**Ainda não existe pacote para Swift.** Este repositório guarda só o rascunho do manifesto e exemplos planejados. A API é HTTP simples e já funciona em Swift: use qualquer cliente HTTP e siga a [referência da Consulta Simples](https://www.cpfhub.io/documentacao/referencia/cpf).
 
 O plano Grátis tem 50 créditos por mês, sem cartão. CPF não encontrado não consome crédito. [Criar conta grátis](https://app.cpfhub.io) · [Documentação](https://www.cpfhub.io/documentacao/inicio) · [Preços](https://www.cpfhub.io/precos)
